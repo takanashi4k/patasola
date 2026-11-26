@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Patasola: El Inicio de la Leyenda (Kienan) — Sitio web oficial del proyecto multimedia interactivo desarrollado por Diego Fernando Aroca Romero (UNAD).">
+  <meta name="author" content="Diego Fernando Aroca Romero">
+  <meta name="theme-color" content="#090d0c">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CO">
+  <meta property="og:title" content="Patasola: El Inicio de la Leyenda — Kienan | Proyecto Multimedia UNAD">
+  <meta property="og:description" content="Videojuego de supervivencia en tercera persona inspirado en la tradición oral de la Patasola. Incluye catálogo de producción, arte, arquitectura e integración con itch.io.">
+  <meta property="og:image" content="assets/img/pptx/image1.webp">
+  <title>Patasola: El Inicio de la Leyenda — Kienan | Proyecto Multimedia UNAD</title>
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preload" as="image" href="assets/img/pptx/image1.webp" type="image/webp">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Fondo oscuro para menú móvil -->
+  <div class="nav-backdrop" id="nav-backdrop" aria-hidden="true"></div>
+
+  <!-- ========================================================================
+       BARRA DE NAVEGACIÓN PRINCIPAL
+       ======================================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#inicio" class="brand" aria-label="Ir al inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2c1.5 3.5 4 5.5 4 9a4 4 0 1 1-8 0c0-2 1-3.8 2-5.5 0 1.8 1 2.5 2 2.5 0-2.2-.5-4 0-6z"/>
+            <path d="M5 20h14"/>
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <span class="brand-name">PATASOLA</span>
+          <span class="brand-tag">Kienan · UNAD</span>
+        </span>
+      </a>
+
+      <nav class="nav-drawer" id="nav-drawer" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+          <li><a href="#jugar" class="nav-link">Jugar</a></li>
+          <li><a href="#narrativa" class="nav-link">Historia</a></li>
+          <li><a href="#contexto" class="nav-link">Contexto</a></li>
+          <li><a href="#produccion" class="nav-link">Libro</a></li>
+          <li><a href="#galeria" class="nav-link">Arte</a></li>
+          <li><a href="#sistema" class="nav-link">Ingeniería</a></li>
+          <li><a href="#creditos" class="nav-link">Créditos</a></li>
+        </ul>
+        <a href="https://hitamuki.itch.io/kienan-tarea-4" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-nav-mobile">
+          Jugar en itch.io
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M7 7h10v10"/></svg>
+        </a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="https://hitamuki.itch.io/kienan-tarea-4" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-nav-desktop">
+          <span>Jugar en itch.io</span>
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>
+        </a>
+
+        <button type="button" class="menu-toggle" id="mobile-menu-btn" aria-label="Abrir menú de navegación" aria-expanded="false">
+          <svg class="icon-menu" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg class="icon-close" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ======================================================================
+         BLOQUE 1: HERO EDITORIAL
+         ====================================================================== -->
+    <section class="hero" id="inicio">
+      <div class="container hero-layout">
+        <div class="hero-copy">
+          <div class="eyebrow-row">
+            <span class="pill pill-gold">Proyecto de Ingeniería I - TIC · 202456921</span>
+            <span class="pill">UNAD · ECBTI · Fase 5</span>
+          </div>
+
+          <h1 class="hero-heading">
+            Patasola
+            <span class="hero-subheading">El Inicio de la Leyenda — Kienan</span>
+          </h1>
+
+          <p class="hero-description">
+            Videojuego de disparos y supervivencia en tercera persona desarrollado en <strong>Unity 6</strong> con estética <em>Low Poly</em> inspirada en consolas clásicas. Una propuesta interactiva creada para preservar y divulgar la tradición oral del territorio entre las nuevas generaciones.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="https://hitamuki.itch.io/kienan-tarea-4" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+              <span>Jugar en itch.io</span>
+            </a>
+            <a href="#produccion" class="btn btn-outline btn-lg">
+              <span>Ver Catálogo de Producción</span>
+            </a>
+          </div>
+
+          <dl class="hero-stats">
+            <div class="stat-cell">
+              <dt>Autor</dt>
+              <dd>Diego Fernando Aroca R.</dd>
+            </div>
+            <div class="stat-cell">
+              <dt>Motor</dt>
+              <dd>Unity 6.3 LTS (URP)</dd>
+            </div>
+            <div class="stat-cell">
+              <dt>Dirección de Arte</dt>
+              <dd>3D Low Poly (Estilo PS2)</dd>
+            </div>
+            <div class="stat-cell">
+              <dt>Público Objetivo</dt>
+              <dd>Jóvenes de 15 a 30 años</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <figure
+            class="poster-frame"
+            data-lightbox-img="assets/img/pptx/image1.webp"
+            data-lightbox-title="Portada Oficial — Patasola: El Inicio de la Leyenda"
+            data-lightbox-desc="Ilustración principal de Kienan en el bosque de niebla nocturno empuñando la escopeta oxidada."
+          >
+            <img src="assets/img/pptx/image1.webp" alt="Kienan en el bosque nocturno sosteniendo la escopeta oxidada">
+            <figcaption class="poster-bar">
+              <div>
+                <strong>Protagonista: Kienan (27 años)</strong>
+                <span>Supervivencia por oleadas en el bosque de niebla</span>
+              </div>
+              <span class="zoom-chip" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg>
+              </span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         BLOQUE 2: ACCESO EXCLUSIVO EN ITCH.IO Y CONTROLES
+         ====================================================================== -->
+    <section class="section section-alt" id="jugar">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Experiencia Interactiva Publicada</span>
+          <h2 class="section-title">Jugar «Patasola: Kienan» en itch.io</h2>
+          <p class="section-lead">
+            La versión final consolidada del videojuego se encuentra alojada y disponible públicamente en <strong>itch.io</strong>, lista para ejecutarse desde el navegador con soporte de pantalla completa y audio espacial.
+          </p>
+        </div>
+
+        <div class="itch-showcase-grid">
+          <div class="itch-launch-card">
+            <div class="itch-art-banner">
+              <img src="assets/img/pptx/image12.webp" alt="Vista conceptual de combate en tercera persona de Kienan frente a las oleadas">
+              <div class="itch-art-overlay">
+                <span class="status-badge">
+                  <span class="status-dot"></span>
+                  Publicado oficialmente en itch.io · v0.1.0
+                </span>
+              </div>
+            </div>
+
+            <div class="itch-launch-body">
+              <div class="itch-launch-text">
+                <h3>Sobrevive al juicio en el bosque de niebla</h3>
+                <p>
+                  Enfrenta oleadas progresivas de aldeanos enfurecidos empleando el entorno nocturno, la carrera táctica y los dos cañones de la escopeta oxidada hallada al pie de la palma de cuesco.
+                </p>
+              </div>
+
+              <div class="itch-cta-row">
+                <a href="https://hitamuki.itch.io/kienan-tarea-4" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg btn-full-sm">
+                  <span>Abrir y Jugar en itch.io</span>
+                  <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+
+              <div class="url-copy-bar">
+                <div class="url-copy-text">
+                  <span class="url-label">Enlace directo:</span>
+                  <code>https://hitamuki.itch.io/kienan-tarea-4</code>
+                </div>
+                <button type="button" class="btn-chip" id="copy-itch-url-btn">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copiar enlace</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="controls-column">
+            <div class="surface-card">
+              <div class="card-header-inline">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M8 14h8"/></svg>
+                <h3>Controles del Sistema</h3>
+              </div>
+
+              <div class="controls-list">
+                <div class="control-row">
+                  <kbd class="kbd-tag">W A S D</kbd>
+                  <div>
+                    <strong>Desplazamiento</strong>
+                    <span>Movimiento en cuatro direcciones por el claro</span>
+                  </div>
+                </div>
+                <div class="control-row">
+                  <kbd class="kbd-tag">SHIFT</kbd>
+                  <div>
+                    <strong>Carrera táctica</strong>
+                    <span>Incrementa la velocidad para evadir cercos</span>
+                  </div>
+                </div>
+                <div class="control-row">
+                  <kbd class="kbd-tag">CLIC IZQ</kbd>
+                  <div>
+                    <strong>Disparo principal</strong>
+                    <span>Acciona la escopeta oxidada a corta distancia</span>
+                  </div>
+                </div>
+                <div class="control-row">
+                  <kbd class="kbd-tag">TECLA R</kbd>
+                  <div>
+                    <strong>Recarga</strong>
+                    <span>Abastece cartuchos en la recámara del arma</span>
+                  </div>
+                </div>
+                <div class="control-row">
+                  <kbd class="kbd-tag">RATÓN</kbd>
+                  <div>
+                    <strong>Cámara 3.ª persona</strong>
+                    <span>Seguimiento sobre el hombro y puntería</span>
+                  </div>
+                </div>
+                <div class="control-row">
+                  <kbd class="kbd-tag">ESC</kbd>
+                  <div>
+                    <strong>Menú de pausa</strong>
+                    <span>Pausar partida, revisar guía o volver al inicio</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="surface-card compact-check-card">
+              <h4>Verificación de Consolidación Final</h4>
+              <ul class="clean-check-list">
+                <li>Navegación completa entre menú, historieta, combate, pausa y derrota.</li>
+                <li>Integración de modelos Low Poly, animaciones, HUD en tiempo real y audio.</li>
+                <li>Optimización de geometría e instancias para fluidez constante (~60 FPS).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         BLOQUE 3: SINOPSIS Y LECTOR DE GUION LITERARIO
+         ====================================================================== -->
+    <section class="section" id="narrativa">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Diseño Narrativo y Tradición Oral</span>
+          <h2 class="section-title">Sinopsis y Guion Literario</h2>
+          <p class="section-lead">
+            Reinterpretación dramática del mito de la <strong>Patasola</strong> que sitúa al jugador en el origen trágico de su leyenda antes de comenzar las oleadas de supervivencia.
+          </p>
+        </div>
+
+        <div class="synopsis-panel">
+          <div class="synopsis-body">
+            <h3>El juicio injusto y la huida de Kienan</h3>
+            <p>
+              La historia sigue a <strong>Kienan</strong>, una joven indígena de 27 años que, al regresar a su choza construida en palma, descubre el cadáver de su esposo, el <strong>Cacique</strong> de la comunidad. Al salir en busca de auxilio y comunicar la noticia al anciano sabio <strong>Raúl</strong>, el pueblo alterado la señala como culpable del crimen.
+            </p>
+            <p>
+              Juzgada frente a la aldea bajo el palo de mango, recibe la sentencia de que <strong>le corten una pata al mediodía siguiente</strong>. Durante la noche, encerrada en una celda de madera, encuentra un barrote flojo y logra escapar hacia un bosque sombrío cubierto de niebla. Al pie de una <strong>palma de cuesco</strong> halla una escopeta oxidada con cartuchos; acorralada en un claro por la multitud que sigue su rastro, deberá resistir para sobrevivir.
+            </p>
+
+            <div class="synopsis-pillars">
+              <div class="pillar-chip">
+                <span>Protagonista</span>
+                <strong>Kienan (27 años)</strong>
+              </div>
+              <div class="pillar-chip">
+                <span>Antagonistas</span>
+                <strong>Raúl y pobladores (Anacleto)</strong>
+              </div>
+              <div class="pillar-chip">
+                <span>Hito botánico local</span>
+                <strong>Palma de cuesco</strong>
+              </div>
+            </div>
+          </div>
+
+          <figure
+            class="synopsis-media"
+            data-lightbox-img="assets/img/pptx/image9.webp"
+            data-lightbox-title="Storyboard Introductorio — El Hallazgo y la Sentencia"
+            data-lightbox-desc="Primeras cuatro viñetas que abren la narrativa del videojuego antes de la partida."
+          >
+            <img src="assets/img/pptx/image9.webp" alt="Viñetas de la historieta introductoria de Kienan">
+            <figcaption>Secuencia ilustrada de introducción narrativa · Clic para ampliar</figcaption>
+          </figure>
+        </div>
+
+        <div class="reader-shell">
+          <div class="reader-topbar">
+            <div>
+              <h3>Libreto Cinematográfico de la Historieta</h3>
+              <p>Selecciona un acto para recorrer las escenas, acotaciones sonoras y diálogos originales.</p>
+            </div>
+            <div class="segmented-tabs" role="tablist" aria-label="Actos del guion">
+              <button type="button" class="seg-btn script-tab-btn active" data-act="acto-1">Acto I: Aldea y Juicio</button>
+              <button type="button" class="seg-btn script-tab-btn" data-act="acto-2">Acto II: Fuga y Bosque</button>
+              <button type="button" class="seg-btn script-tab-btn" data-act="all">Ver Todo (9)</button>
+            </div>
+          </div>
+
+          <div id="script-acts-container" class="reader-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         BLOQUE 4: CONTEXTO CULTURAL, ÉTICA, OBJETIVOS Y PÚBLICO (BENTO GRID)
+         ====================================================================== -->
+    <section class="section section-alt" id="contexto">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Investigación, Ética y Audiencia</span>
+          <h2 class="section-title">Problemática, Objetivos y Público Objetivo</h2>
+          <p class="section-lead">
+            Fundamentación social, cultural y metodológica que articula el rescate del patrimonio oral con el diseño centrado en jugadores jóvenes.
+          </p>
+        </div>
+
+        <div class="bento-grid-3">
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a7 7 0 0 1 7 7c0 2.38-1.19 4.47-3 5.74V17a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2v-2.26C6.19 13.47 5 11.38 5 9a7 7 0 0 1 7-7z"/><path d="M9 21h6"/></svg>
+            </div>
+            <h3>Problemática Abordada</h3>
+            <p>
+              Pérdida progresiva y desconocimiento de las historias orales transmitidas tradicionalmente junto al fogón. Estas narraciones carecen de respaldos digitales en la región y pierden vigencia frente al consumo exclusivo de entretenimiento extranjero.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 20h18L14 6l-4 7-3-3-4 10z"/></svg>
+            </div>
+            <h3>Contexto Territorial</h3>
+            <p>
+              La <strong>migración juvenil hacia centros urbanos</strong> y el <strong>fallecimiento natural de los adultos mayores</strong> (guardianes de la tradición oral) interrumpen la cadena intergeneracional, poniendo en riesgo de extinción relatos autóctonos únicos.
+            </p>
+          </article>
+
+          <article class="bento-card">
+            <div class="bento-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v18M5 7l7-4 7 4M5 7l-3 6h6L5 7zm14 0l-3 6h6l-3-6z"/></svg>
+            </div>
+            <h3>Marco Ético y Cultural</h3>
+            <p>
+              El proyecto declara con transparencia ser una <strong>adaptación creativa inspirada en el relato de la Patasola</strong>, no una reconstrucción histórica exacta ni única versión, promoviendo respeto patrimonial, accesibilidad y atribución responsable.
+            </p>
+          </article>
+        </div>
+
+        <div class="bento-grid-2">
+          <article class="bento-card">
+            <span class="card-overline">Propósito Formativo y Tecnológico</span>
+            <h3>Objetivo General y Específicos</h3>
+            <p class="bento-lead-p">
+              Diseñar, desarrollar y publicar un prototipo funcional de videojuego de supervivencia en tercera persona en Unity, inspirado en la tradición oral de la Patasola, para preservar y divulgar la memoria cultural del territorio en jóvenes.
+            </p>
+            <ul class="structured-list">
+              <li>
+                <strong>1. Registro digital interactivo:</strong>
+                Adaptar el relato local de Kienan integrando historieta secuencial y mecánicas de acción en tercera persona.
+              </li>
+              <li>
+                <strong>2. Conexión con audiencias jóvenes:</strong>
+                Acercar el patrimonio intangible mediante un formato atractivo y cercano a sus hábitos de consumo digital.
+              </li>
+              <li>
+                <strong>3. Divulgación abierta en línea:</strong>
+                Publicar el videojuego en itch.io acompañado de este portal documental con su arquitectura y proceso creativo.
+              </li>
+            </ul>
+          </article>
+
+          <article class="bento-card">
+            <span class="card-overline">Perfil de Usuario</span>
+            <h3>Público Objetivo (15 a 30 años)</h3>
+            <p class="bento-lead-p">
+              Dirigido principalmente a jóvenes entusiastas de los videojuegos de acción y supervivencia por rondas, extensible a cualquier persona interesada en conocer narrativas regionales.
+            </p>
+
+            <div class="audience-metrics">
+              <div class="metric-tile">
+                <span>Edad principal</span>
+                <strong>15 – 30 años</strong>
+              </div>
+              <div class="metric-tile">
+                <span>Referente mecánico</span>
+                <strong>Supervivencia por rondas</strong>
+              </div>
+              <div class="metric-tile">
+                <span>Contexto de uso</span>
+                <strong>Entretenimiento y cultura</strong>
+              </div>
+              <div class="metric-tile">
+                <span>Valor diferencial</span>
+                <strong>Mito local + Arte PS2</strong>
+              </div>
+            </div>
+
+            <div class="callout-subtle">
+              <strong>Beneficio esperado:</strong> Transformar al jugador de espectador pasivo a participante activo dentro de un relato ancestral de su propio territorio.
+            </div>
+          </article>
+        </div>
+
+        <div class="timeline-strip">
+          <div class="timeline-header">
+            <strong>Horizonte Metodológico del Curso</strong>
+            <span>Ciclo iterativo ejecutado desde la formulación hasta la publicación</span>
+          </div>
+          <ol class="timeline-steps">
+            <li><span>01</span><strong>Investigar</strong><small>Problema oral y entorno</small></li>
+            <li><span>02</span><strong>Diseñar</strong><small>Guion, arte y requisitos</small></li>
+            <li><span>03</span><strong>Prototipar</strong><small>Mecánicas 3D en Unity</small></li>
+            <li><span>04</span><strong>Evaluar</strong><small>Pruebas y optimización</small></li>
+            <li><span>05</span><strong>Publicar</strong><small>itch.io y portal documental</small></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         BLOQUE 5: LIBRO DE PRODUCCIÓN — CATÁLOGO DIGITAL INTERACTIVO
+         ====================================================================== -->
+    <section class="section" id="produccion">
+      <div class="container">
+        <div class="section-head-split">
+          <div>
+            <span class="section-kicker">Catálogo Editorial Interactivo · 19 Páginas Oficiales</span>
+            <h2 class="section-title">Libro de Producción</h2>
+            <p class="section-lead">
+              Las páginas se deslizan suavemente de forma automática. Posa el cursor sobre cualquier lámina para pausar la lectura, salta por capítulos o explóralas a pantalla completa.
+            </p>
+          </div>
+          <div class="header-btn-group">
+            <a href="assets/docs/Libro_de_produccion_Patasola.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-gold">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M12 18v-6M9 15l3 3 3-3"/></svg>
+              <span>Abrir / Descargar PDF</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contenedor Principal del Catálogo Editorial -->
+        <div class="catalog-showcase" id="catalog-showcase">
+          <!-- Índice Rápido por Capítulos -->
+          <div class="catalog-chapters-bar" id="catalog-chapters-bar" role="tablist" aria-label="Capítulos del Libro de Producción"></div>
+
+          <!-- Escenario Panorámico con Deslizamiento Suave -->
+          <div class="catalog-viewport" id="catalog-viewport">
+            <div class="catalog-track" id="catalog-track"></div>
+
+            <!-- Botones Flotantes Laterales -->
+            <button type="button" class="catalog-edge-btn prev" id="catalog-prev-btn" aria-label="Página anterior del catálogo">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg>
+            </button>
+            <button type="button" class="catalog-edge-btn next" id="catalog-next-btn" aria-label="Página siguiente del catálogo">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg>
+            </button>
+
+            <!-- Barra Dorada de Auto-Avance -->
+            <div class="catalog-progress-rail" aria-hidden="true">
+              <div class="catalog-progress-fill" id="catalog-progress-fill"></div>
+            </div>
+          </div>
+
+          <!-- Barra de Información de Página y Controles de Reproducción -->
+          <div class="catalog-Statusbar">
+            <div class="catalog-page-meta">
+              <div class="catalog-meta-topline">
+                <span class="catalog-counter-pill" id="catalog-page-indicator">01 / 19</span>
+                <span class="catalog-cat-label" id="catalog-page-category">Portada Oficial</span>
+              </div>
+              <h3 class="catalog-slide-title" id="catalog-page-title">Patasola: El inicio de la leyenda</h3>
+              <p class="catalog-slide-desc" id="catalog-page-summary"></p>
+            </div>
+
+            <div class="catalog-controls-cluster">
+              <button type="button" class="btn-chip catalog-autoplay-btn" id="catalog-playpause-btn" aria-pressed="false" title="Pausar o reanudar el avance automático">
+                <svg class="icon-pause" viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+                <svg class="icon-play" viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                <span id="catalog-playpause-label">Auto-avance activo</span>
+              </button>
+
+              <button type="button" class="btn-chip" id="catalog-zoom-btn" title="Ampliar esta página en pantalla completa">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                <span>Ampliar página</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Tira Inferior Deslizable de Miniaturas (01 a 19) -->
+          <div class="catalog-thumbs-strip" id="catalog-thumbs-strip" aria-label="Miniaturas de las 19 páginas"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         BLOQUE 6: PIEZAS GRÁFICAS RELEVANTES (GALERÍA MULTIMEDIA INDEPENDIENTE)
+         ====================================================================== -->
+    <section class="section section-alt" id="galeria">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Repositorio Visual en Alta Resolución</span>
+          <h2 class="section-title">Piezas Gráficas Relevantes</h2>
+          <p class="section-lead">
+            Inspecciona individualmente el <strong>Concept Art</strong> de personajes y armamento, las viñetas del <strong>Storyboard</strong>, las fotografías reales del <strong>territorio</strong> y los registros del proceso técnico.
+          </p>
+        </div>
+
+        <div class="subfilter-bar">
+          <div class="segmented-tabs" role="tablist" aria-label="Categorías de galería">
+            <button type="button" class="seg-btn gallery-filter-btn active" data-filter="all">Todas (18)</button>
+            <button type="button" class="seg-btn gallery-filter-btn" data-filter="concept">Concept Art</button>
+            <button type="button" class="seg-btn gallery-filter-btn" data-filter="storyboard">Storyboard</button>
+            <button type="button" class="seg-btn gallery-filter-btn" data-filter="moodboard">Moodboard y Territorio</button>
+            <button type="button" class="seg-btn gallery-filter-btn" data-filter="diagramas">Diagramas y Proceso</button>
+          </div>
+          <span class="count-label" id="gallery-count-badge">18 piezas gráficas</span>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         BLOQUE 7: INGENIERÍA DEL SISTEMA, RECURSOS Y FICHA TÉCNICA
+         ====================================================================== -->
+    <section class="section" id="sistema">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Arquitectura Funcional y Stack Multimedia</span>
+          <h2 class="section-title">Descripción del Sistema Interactivo y Recursos</h2>
+          <p class="section-lead">
+            Modelado arquitectónico de mecánicas, flujo de pantallas, matriz de requerimientos de software y especificaciones técnicas de construcción.
+          </p>
+        </div>
+
+        <div class="diagram-viewer-shell">
+          <div class="reader-topbar">
+            <div>
+              <h3>Diagramas de Arquitectura e Interacción</h3>
+              <p>Alterna entre los dos esquemas técnicos o ábrelos en formato vectorial de alta precisión.</p>
+            </div>
+            <div class="segmented-tabs" role="tablist" aria-label="Diagramas técnicos">
+              <button type="button" class="seg-btn diagram-tab-btn active" data-diagtab="diag-interacciones">1. Mapa de Interacciones</button>
+              <button type="button" class="seg-btn diagram-tab-btn" data-diagtab="diag-navegacion">2. Flujo de Navegación</button>
+            </div>
+          </div>
+
+          <div class="diagram-panel active" id="diag-interacciones">
+            <div class="diagram-split">
+              <div class="diagram-copy">
+                <h4>Mapa de Interacciones y Comportamiento</h4>
+                <p>
+                  Representa el bucle principal del sistema: entradas de movimiento (<code>WASD</code>) con seguimiento de cámara sobre el hombro, lógica de disparo y recarga (<code>R</code>), validación de impacto sobre enemigos (reducción del 50 % de vida por disparo hasta limpiar la entidad) y daño recibido por Kienan (10 % por golpe enemigo hasta activar el fin de partida).
+                </p>
+                <div class="diagram-actions">
+                  <button
+                    type="button"
+                    class="btn btn-gold btn-sm-pad"
+                    data-lightbox-img="assets/img/docx/image1.webp"
+                    data-lightbox-title="3.1 Mapa de Interacciones y Comportamiento del Sistema"
+                    data-lightbox-desc="Arquitectura completa de entradas, combate, IA enemiga y control de estado de salud."
+                  >
+                    Ampliar Diagrama
+                  </button>
+                  <a href="assets/img/docx/image2.svg" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm-pad">
+                    Abrir Vectorial (.SVG)
+                  </a>
+                </div>
+              </div>
+              <div
+                class="diagram-canvas paper-surface"
+                data-lightbox-img="assets/img/docx/image1.webp"
+                data-lightbox-title="3.1 Mapa de Interacciones y Comportamiento del Sistema"
+                data-lightbox-desc="Arquitectura completa de entradas, combate, IA enemiga y control de estado de salud."
+              >
+                <img src="assets/img/docx/image1.webp" alt="Diagrama del Mapa de Interacciones del Sistema">
+              </div>
+            </div>
+          </div>
+
+          <div class="diagram-panel" id="diag-navegacion">
+            <div class="diagram-split">
+              <div class="diagram-copy">
+                <h4>Diagrama de Flujo de Navegación de Pantallas</h4>
+                <p>
+                  Describe las transiciones de estado en la interfaz de usuario: arranca en la <strong>Pantalla de Inicio</strong>; al presionar Jugar verifica si corresponde a la primera sesión para mostrar la <strong>historieta introductoria</strong> antes de la <strong>Pantalla de Carga</strong> y la <strong>Partida</strong>, habilitando el paso hacia <strong>Pausa</strong> o <strong>Pantalla de Derrota</strong>.
+                </p>
+                <div class="diagram-actions">
+                  <button
+                    type="button"
+                    class="btn btn-gold btn-sm-pad"
+                    data-lightbox-img="assets/img/docx/image3.webp"
+                    data-lightbox-title="3.2 Diagrama de Flujo de Navegación"
+                    data-lightbox-desc="Recorrido completo entre menú principal, introducción narrativa, partida, pausa y pantalla de derrota."
+                  >
+                    Ampliar Diagrama
+                  </button>
+                  <a href="assets/img/docx/image4.svg" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm-pad">
+                    Abrir Vectorial (.SVG)
+                  </a>
+                </div>
+              </div>
+              <div
+                class="diagram-canvas paper-surface"
+                data-lightbox-img="assets/img/docx/image3.webp"
+                data-lightbox-title="3.2 Diagrama de Flujo de Navegación"
+                data-lightbox-desc="Recorrido completo entre menú principal, introducción narrativa, partida, pausa y pantalla de derrota."
+              >
+                <img src="assets/img/docx/image3.webp" alt="Diagrama de Flujo de Navegación">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="reqs-block">
+          <div class="reqs-header">
+            <div>
+              <h3>Matriz de Requerimientos del Sistema</h3>
+              <span class="count-label" id="req-count-text">Mostrando requerimientos principales</span>
+            </div>
+            <div class="search-field">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
+              <input type="search" id="req-search-input" placeholder="Buscar por código, mecánica o criterio...">
+            </div>
+          </div>
+
+          <div class="segmented-tabs reqs-tabs" role="tablist" aria-label="Filtro de requerimientos">
+            <button type="button" class="seg-btn req-filter-btn active" data-reqcat="all">Todos (20)</button>
+            <button type="button" class="seg-btn req-filter-btn" data-reqcat="Control Jugador">Control Jugador</button>
+            <button type="button" class="seg-btn req-filter-btn" data-reqcat="Combate">Combate</button>
+            <button type="button" class="seg-btn req-filter-btn" data-reqcat="IA y Oleadas">IA y Oleadas</button>
+            <button type="button" class="seg-btn req-filter-btn" data-reqcat="Interfaz y Flujo">Interfaz y Flujo</button>
+            <button type="button" class="seg-btn req-filter-btn" data-reqcat="Rendimiento y Calidad">Rendimiento y Calidad</button>
+          </div>
+
+          <div class="req-table-wrap">
+            <table class="req-table">
+              <thead>
+                <tr>
+                  <th>ID</th>
+                  <th>Categoría</th>
+                  <th>Elemento</th>
+                  <th>Requerimiento</th>
+                  <th>Criterio de Aceptación</th>
+                </tr>
+              </thead>
+              <tbody id="requirements-tbody"></tbody>
+            </table>
+          </div>
+
+          <div class="center-toggle-row">
+            <button type="button" class="btn btn-outline" id="toggle-reqs-btn">
+              Mostrar los 20 requerimientos completos
+            </button>
+          </div>
+        </div>
+
+        <div class="bento-grid-2 tech-resources-anchor" id="recursos">
+          <article class="bento-card">
+            <span class="card-overline">Especificaciones del Producto</span>
+            <h3>Ficha Técnica Oficial</h3>
+            <dl class="specs-list">
+              <div><dt>Título</dt><dd>Patasola: El Inicio de la Leyenda</dd></div>
+              <div><dt>Versión publicada</dt><dd>Kienan v0.1.0</dd></div>
+              <div><dt>Motor gráfico</dt><dd>Unity 6 (6.3 LTS · URP)</dd></div>
+              <div><dt>Distribución oficial</dt><dd><a href="https://hitamuki.itch.io/kienan-tarea-4" target="_blank" rel="noopener noreferrer">hitamuki.itch.io/kienan-tarea-4</a></dd></div>
+              <div><dt>Género</dt><dd>Supervivencia y disparos en 3.ª persona</dd></div>
+              <div><dt>Modo y cámara</dt><dd>Un jugador · Cámara sobre el hombro</dd></div>
+              <div><dt>Controles</dt><dd>Teclado (WASD, Shift, R, Esc) y Ratón</dd></div>
+              <div><dt>Resolución base</dt><dd>1280×720 px adaptable / 1920×1080 px</dd></div>
+            </dl>
+          </article>
+
+          <article class="bento-card">
+            <span class="card-overline">Herramientas y Experiencia de Usuario</span>
+            <h3>Recursos Utilizados y Accesibilidad</h3>
+            <ul class="structured-list">
+              <li>
+                <strong>Desarrollo e ingeniería:</strong>
+                Unity 6.3 LTS con programación en C# para control en tercera persona, sistema de rondas, IA de persecución y gestión de HUD.
+              </li>
+              <li>
+                <strong>Activos visuales y sonoros:</strong>
+                Modelos 3D <em>Low Poly</em>, fotografías de texturas reales del territorio, apoyo de IA generativa en preproducción (Concept Art / Storyboard) y bibliotecas abiertas con licencia compatible.
+              </li>
+              <li>
+                <strong>Accesibilidad y aprendizaje gradual:</strong>
+                Guía de controles integrada al inicio y en pausa, retroalimentación bimodal (visual + auditiva) y progresión gradual de enemigos por oleada.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         BLOQUE 8: CRÉDITOS Y REFERENCIAS BIBLIOGRÁFICAS APA
+         ====================================================================== -->
+    <section class="section section-alt" id="creditos">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Autoría Institucional y Fuentes</span>
+          <h2 class="section-title">Créditos y Referencias Bibliográficas</h2>
+        </div>
+
+        <div class="credits-grid">
+          <div class="bento-card author-card">
+            <span class="pill pill-gold">Autoría del Proyecto</span>
+            <h3>Diego Fernando Aroca Romero</h3>
+            <p class="author-role">Investigación, Narrativa, Dirección de Arte, Desarrollo en Unity y Portal Web</p>
+            <dl class="specs-list compact">
+              <div><dt>Universidad</dt><dd>Universidad Nacional Abierta y a Distancia (UNAD)</dd></div>
+              <div><dt>Escuela</dt><dd>Ciencias Básicas, Tecnología e Ingeniería (ECBTI)</dd></div>
+              <div><dt>Curso</dt><dd>Proyecto de Ingeniería I - TIC (202456921)</dd></div>
+              <div><dt>Validación Diseño</dt><dd>Tutora Lina Beatriz Forero Rojas</dd></div>
+              <div><dt>Año</dt><dd>2026</dd></div>
+            </dl>
+          </div>
+
+          <div class="bento-card">
+            <span class="card-overline">Transparencia y Uso Responsable</span>
+            <h3>Propiedad Intelectual y Atribución</h3>
+            <p class="bento-lead-p">
+              Proyecto elaborado con fines académicos y de salvaguardia cultural. El registro fotográfico de paisajes, texturas orgánicas y palma de cuesco fue realizado directamente en el territorio por el autor.
+            </p>
+            <p class="muted-note">
+              Los recursos gráficos de preproducción asistidos por herramientas de IA y los activos complementarios de bibliotecas gratuitas respetan sus respectivas licencias y los lineamientos de integridad académica del Acuerdo 029 de 2013 de la UNAD.
+            </p>
+          </div>
+        </div>
+
+        <div class="apa-shell">
+          <div class="apa-header">
+            <div>
+              <h3>Referencias Bibliográficas (Normas APA 7.ª Edición)</h3>
+              <p>17 fuentes académicas y técnicas consultadas durante las fases del proyecto.</p>
+            </div>
+          </div>
+
+          <ul class="apa-list" id="apa-references-list"></ul>
+
+          <div class="center-toggle-row">
+            <button type="button" class="btn btn-outline" id="toggle-apa-btn">
+              Ver las 17 referencias bibliográficas completas
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================================================
+       PIE DE PÁGINA
+       ======================================================================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Patasola: El Inicio de la Leyenda — Kienan</strong>
+        <span>Diego Fernando Aroca Romero · UNAD ECBTI · 2026</span>
+      </div>
+      <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="https://hitamuki.itch.io/kienan-tarea-4" target="_blank" rel="noopener noreferrer">Jugar en itch.io</a>
+        <a href="assets/docs/Libro_de_produccion_Patasola.pdf" target="_blank" rel="noopener noreferrer">Libro de Producción (.PDF)</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       VISOR LIGHTBOX CON NAVEGACIÓN ANTERIOR / SIGUIENTE
+       ======================================================================== -->
+  <div class="lightbox" id="lightbox-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Visor de imagen ampliada">
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <div class="lightbox-titles">
+          <h4 id="lightbox-title">Pieza Gráfica</h4>
+          <span id="lightbox-counter" class="lightbox-counter"></span>
+        </div>
+        <button type="button" class="lightbox-icon-btn" id="lightbox-close" aria-label="Cerrar visor">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav prev" id="lightbox-prev" aria-label="Imagen anterior">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <img id="lightbox-img" src="" alt="">
+        <button type="button" class="lightbox-nav next" id="lightbox-next" aria-label="Imagen siguiente">
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+
+      <div class="lightbox-caption" id="lightbox-desc"></div>
+    </div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
