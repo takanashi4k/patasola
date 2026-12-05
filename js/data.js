@@ -5,6 +5,7 @@
 
 const PROJECT_DATA = {
   itchioUrl: "https://hitamuki.itch.io/kienan-tarea-4",
+  youtubeUrl: "https://youtu.be/x7iZFuUBS88",
 
   // Capítulos del Catálogo Digital (Libro de producción.pdf — 19 páginas reales)
   catalogChapters: [

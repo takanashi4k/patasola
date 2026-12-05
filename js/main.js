@@ -61,23 +61,28 @@ function initNavigation() {
   }, { passive: true });
 }
 
-// 2. Copiar enlace oficial de itch.io
+// 2. Copiar enlaces oficiales (itch.io y video de YouTube)
 function initCopyItchioUrl() {
-  const copyBtn = document.getElementById("copy-itch-url-btn");
-  if (!copyBtn) return;
+  const bindCopy = (btnId, url) => {
+    const btn = document.getElementById(btnId);
+    if (!btn || !url) return;
 
-  copyBtn.addEventListener("click", () => {
-    navigator.clipboard.writeText(PROJECT_DATA.itchioUrl).then(() => {
-      const span = copyBtn.querySelector("span");
-      const prev = span ? span.textContent : "Copiar enlace";
-      if (span) span.textContent = "Enlace copiado";
-      copyBtn.classList.add("copied");
-      setTimeout(() => {
-        if (span) span.textContent = prev;
-        copyBtn.classList.remove("copied");
-      }, 2000);
+    btn.addEventListener("click", () => {
+      navigator.clipboard.writeText(url).then(() => {
+        const span = btn.querySelector("span");
+        const prev = span ? span.textContent : "Copiar enlace";
+        if (span) span.textContent = "Enlace copiado";
+        btn.classList.add("copied");
+        setTimeout(() => {
+          if (span) span.textContent = prev;
+          btn.classList.remove("copied");
+        }, 2000);
+      });
     });
-  });
+  };
+
+  bindCopy("copy-itch-url-btn", PROJECT_DATA.itchioUrl);
+  bindCopy("copy-video-url-btn", PROJECT_DATA.youtubeUrl);
 }
 
 // 3. Lector de Guion Literario

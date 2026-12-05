@@ -46,6 +46,7 @@
         <ul class="nav-list">
           <li><a href="#inicio" class="nav-link active">Inicio</a></li>
           <li><a href="#jugar" class="nav-link">Jugar</a></li>
+          <li><a href="#video" class="nav-link">Video</a></li>
           <li><a href="#narrativa" class="nav-link">Historia</a></li>
           <li><a href="#contexto" class="nav-link">Contexto</a></li>
           <li><a href="#produccion" class="nav-link">Libro</a></li>
@@ -267,9 +268,89 @@
     </section>
 
     <!-- ======================================================================
-         BLOQUE 3: SINOPSIS Y LECTOR DE GUION LITERARIO
+         BLOQUE 3: VIDEO DE SOCIALIZACIÓN Y PRESENTACIÓN FINAL
          ====================================================================== -->
-    <section class="section" id="narrativa">
+    <section class="section" id="video">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">Paso 4 · Socialización del Proyecto</span>
+          <h2 class="section-title">Video de Presentación Final</h2>
+          <p class="section-lead">
+            Recorrido audiovisual donde se presenta la problemática cultural abordada, el funcionamiento del prototipo interactivo, sus principales mecánicas y los aprendizajes obtenidos durante el desarrollo.
+          </p>
+        </div>
+
+        <div class="video-showcase-grid">
+          <div class="video-embed-card">
+            <div class="video-frame">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/x7iZFuUBS88?rel=0"
+                title="Video de presentación y socialización — Patasola: El Inicio de la Leyenda (Kienan)"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              ></iframe>
+            </div>
+
+            <div class="video-bar">
+              <div class="url-copy-text">
+                <span class="url-label">YouTube:</span>
+                <code>https://youtu.be/x7iZFuUBS88</code>
+              </div>
+
+              <div class="video-bar-actions">
+                <button type="button" class="btn-chip" id="copy-video-url-btn">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <span>Copiar enlace</span>
+                </button>
+                <a href="https://youtu.be/x7iZFuUBS88" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm-pad">
+                  <span>Ver en YouTube</span>
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M7 7h10v10"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="surface-card video-topics-card">
+            <div>
+              <div class="card-header-inline">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M10 9l5 3-5 3V9z"/></svg>
+                <h3>Ejes de la Socialización</h3>
+              </div>
+
+              <ul class="video-topics-list">
+                <li>
+                  <strong>Problema y propuesta</strong>
+                  Preservación de la tradición oral de la Patasola mediante un videojuego interactivo.
+                </li>
+                <li>
+                  <strong>Características e interacciones</strong>
+                  Cámara en tercera persona, escopeta oxidada, sistema de oleadas y estética Low Poly.
+                </li>
+                <li>
+                  <strong>Resultados y despliegue</strong>
+                  Prototipo funcional en itch.io, catálogo del Libro de Producción y portal web.
+                </li>
+                <li>
+                  <strong>Aprendizajes y desafíos</strong>
+                  Evolución iterativa desde la investigación inicial hasta la publicación final.
+                </li>
+              </ul>
+            </div>
+
+            <div class="callout-subtle">
+              <strong>Nota:</strong> Si estás viendo la página en modo local sin conexión, utiliza el botón <em>Ver en YouTube</em> para abrir el video directamente.
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         BLOQUE 4: SINOPSIS Y LECTOR DE GUION LITERARIO
+         ====================================================================== -->
+    <section class="section section-alt" id="narrativa">
       <div class="container">
         <div class="section-head">
           <span class="section-kicker">Diseño Narrativo y Tradición Oral</span>
@@ -337,7 +418,7 @@
     <!-- ======================================================================
          BLOQUE 4: CONTEXTO CULTURAL, ÉTICA, OBJETIVOS Y PÚBLICO (BENTO GRID)
          ====================================================================== -->
-    <section class="section section-alt" id="contexto">
+    <section class="section" id="contexto">
       <div class="container">
         <div class="section-head">
           <span class="section-kicker">Investigación, Ética y Audiencia</span>
@@ -453,7 +534,7 @@
     <!-- ======================================================================
          BLOQUE 5: LIBRO DE PRODUCCIÓN — CATÁLOGO DIGITAL INTERACTIVO
          ====================================================================== -->
-    <section class="section" id="produccion">
+    <section class="section section-alt" id="produccion">
       <div class="container">
         <div class="section-head-split">
           <div>
@@ -528,7 +609,7 @@
     <!-- ======================================================================
          BLOQUE 6: PIEZAS GRÁFICAS RELEVANTES (GALERÍA MULTIMEDIA INDEPENDIENTE)
          ====================================================================== -->
-    <section class="section section-alt" id="galeria">
+    <section class="section" id="galeria">
       <div class="container">
         <div class="section-head">
           <span class="section-kicker">Repositorio Visual en Alta Resolución</span>
@@ -556,7 +637,7 @@
     <!-- ======================================================================
          BLOQUE 7: INGENIERÍA DEL SISTEMA, RECURSOS Y FICHA TÉCNICA
          ====================================================================== -->
-    <section class="section" id="sistema">
+    <section class="section section-alt" id="sistema">
       <div class="container">
         <div class="section-head">
           <span class="section-kicker">Arquitectura Funcional y Stack Multimedia</span>
@@ -729,7 +810,7 @@
     <!-- ======================================================================
          BLOQUE 8: CRÉDITOS Y REFERENCIAS BIBLIOGRÁFICAS APA
          ====================================================================== -->
-    <section class="section section-alt" id="creditos">
+    <section class="section" id="creditos">
       <div class="container">
         <div class="section-head">
           <span class="section-kicker">Autoría Institucional y Fuentes</span>
@@ -795,6 +876,7 @@
       <div class="footer-links">
         <a href="#inicio">Inicio</a>
         <a href="https://hitamuki.itch.io/kienan-tarea-4" target="_blank" rel="noopener noreferrer">Jugar en itch.io</a>
+        <a href="https://youtu.be/x7iZFuUBS88" target="_blank" rel="noopener noreferrer">Video de Presentación</a>
         <a href="assets/docs/Libro_de_produccion_Patasola.pdf" target="_blank" rel="noopener noreferrer">Libro de Producción (.PDF)</a>
       </div>
     </div>
